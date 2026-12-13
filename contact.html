@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Hormiga Labs</title>
-  <meta name="description" content="Start a project with Hormiga Labs. Lab websites, care plans, and a free 1-hour intro call for scientists and labs." />
+  <meta name="description" content="Start a project with Hormiga Labs. Lab websites, care plans, a free personalized mockup design, and a free 1-hour intro call for scientists and labs." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Open+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -73,6 +73,7 @@
             <div>
               <label for="interest">I'm interested in</label>
               <select id="interest" name="interest">
+                <option value="Free personalized mockup">Free personalized mockup design</option>
                 <option>New lab website</option>
                 <option>Website redesign / rebuild</option>
                 <option>Monthly care plan</option>
@@ -134,6 +135,11 @@
       var msg = document.getElementById("formMsg");
       if (!f) return;
       var ENDPOINT = "https://hormiga-form.mute-bonus-3e90.workers.dev/";
+      // ?interest=mockup preselects the free mockup option
+      if (new URLSearchParams(location.search).get("interest") === "mockup") {
+        var sel = document.getElementById("interest");
+        if (sel) sel.value = "Free personalized mockup";
+      }
       f.addEventListener("submit", async function (e) {
         e.preventDefault();
         var btn = f.querySelector('button[type="submit"]');

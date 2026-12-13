@@ -488,3 +488,18 @@ section.tight { padding: 48px 0; }
 .about-photos img { width: 100%; display: block; filter: saturate(0.92); }
 .about-photos figcaption { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); padding: 10px 2px 4px; }
 @media (max-width: 700px) { .about-photos { grid-template-columns: 1fr; } }
+
+/* Free mockup offer */
+.hero-offer { margin-top: 16px; font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.04em; color: var(--signal); }
+.hero-offer::before { content: "✦ "; }
+.mockup-offer {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center;
+  border: 2px solid var(--signal); padding: 28px 32px; margin-bottom: 40px;
+}
+.mockup-offer .tag {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--signal); border: 1px solid var(--signal); padding: 4px 10px; white-space: nowrap;
+}
+.mockup-offer h3 { font-size: clamp(20px, 2.2vw, 26px); }
+.mockup-offer p { color: var(--grey); font-size: 15px; margin-top: 8px; max-width: 60ch; }
+@media (max-width: 820px) { .mockup-offer { grid-template-columns: 1fr; gap: 16px; padding: 24px; } .mockup-offer .tag { justify-self: start; } }
