@@ -434,7 +434,7 @@ section.tight { padding: 48px 0; }
 @media (max-width: 900px) { .gallery { grid-template-columns: repeat(2, 1fr); } .gallery figure { transform: none !important; } }
 @media (max-width: 520px) { .gallery { grid-template-columns: 1fr; } }
 
-/* ---------- microsoft credibility strip ---------- */
+/* ---------- credibility strip ---------- */
 .ms-strip {
   display: grid; grid-template-columns: 1.1fr auto auto; gap: 40px; align-items: center;
   border: 1px solid var(--line); border-left: 4px solid var(--signal);
